@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+datos/*.sqlite3
+datos/*.sqlite3-journal
+datos/*.sqlite3-wal
+datos/*.sqlite3-shm
+*.log
+.DS_Store
